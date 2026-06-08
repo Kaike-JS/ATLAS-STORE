@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Store | E-commerce Premium Concept</title>
+    <meta name="description" content="Atlas Store - Engenharia de software aplicada a uma experiência de compra premium e veloz.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div id="preloader" role="progressbar" aria-busy="true" aria-label="Iniciando ecossistema Atlas Store">
+    <div class="loader-content">
+        <svg class="premium-spinner" viewBox="0 0 50 50">
+            <circle class="path" cx="25" cy="25" r="20" fill="none" stroke-width="4"></circle>
+        </svg>
+        <span class="loader-brand-text">ATLAS</span>
+    </div>
+</div>
+
+    <header class="header" id="main-header">
+        <div class="container header-content">
+            <a href="#" class="logo" aria-label="Atlas Store Home">
+                Atlas<span>Store</span>
+            </a>
+
+            <nav class="nav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#" class="nav-link active">Início</a></li>
+                    <li><a href="#produtos-section" class="nav-link">Produtos</a></li>
+                    <li><a href="#promo-banner" class="nav-link">Ofertas</a></li>
+                    <li><a href="#newsletter" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box-wrapper">
+                    <input type="text" id="global-search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                </div>
+
+                <button class="icon-btn" id="open-cart-btn" aria-label="Abrir carrinho de compras">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-counter" aria-live="polite">0</span>
+                </button>
+
+                <button class="btn-login">Entrar</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="badge" data-aos="fade">Coleção Exclusiva 2026</span>
+                    <h1>Tecnologia e estilo para mentes inovadoras.</h1>
+                    <p>Descubra uma curadoria meticulosa de hardware e periféricos premium projetados para elevar seu ecossistema digital.</p>
+                    <div class="hero-buttons">
+                        <a href="#produtos-section" class="btn-primary">Comprar Agora</a>
+                        <a href="#categories" class="btn-secondary">Explorar Categorias</a>
+                    </div>
+                </div>
+                <div class="hero-image-pane">
+                    <div class="parallax-glow"></div>
+                    <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800&auto=format&fit=crop&q=80" alt="Hardware Setup de alta performance - Atlas Store" class="parallax-img" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <section class="categories" id="categories">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Navegue por Categoria</h2>
+                    <p>Filtros instantâneos orientados a performance.</p>
+                </div>
+                <div class="categories-filter-row" role="tablist">
+                    <button class="category-chip active" data-category="all" role="tab" aria-selected="true">Todos</button>
+                    <button class="category-chip" data-category="eletronicos" role="tab" aria-selected="false"><i class="fa-solid fa-laptop"></i> Eletrônicos</button>
+                    <button class="category-chip" data-category="smartphones" role="tab" aria-selected="false"><i class="fa-solid fa-mobile-screen"></i> Smartphones</button>
+                    <button class="category-chip" data-category="audio" role="tab" aria-selected="false"><i class="fa-solid fa-headphones"></i> Áudio</button>
+                    <button class="category-chip" data-category="games" role="tab" aria-selected="false"><i class="fa-solid fa-gamepad"></i> Games</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" id="produtos-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Vitrine em Destaque</h2>
+                    <p>Interações reativas em tempo de execução real.</p>
+                </div>
+                <div class="products-grid" id="main-products-grid">
+                    </div>
+            </div>
+        </section>
+
+        <section class="promo-banner" id="promo-banner">
+            <div class="container promo-inner">
+                <div class="promo-content">
+                    <h2>Supremacia Tecnológica: Até 50% OFF</h2>
+                    <p>Atualize seu Setup com as condições exclusivas da assinatura Atlas Black Line.</p>
+                    <button class="btn-primary reverse">Garantir Desconto <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter" id="newsletter">
+            <div class="container">
+                <h2>Conecte-se ao ecossistema</h2>
+                <p>Receba notas de lançamentos, patches de desconto e acessos antecipados semanais.</p>
+                <form class="newsletter-form" id="newsletter-form" novalidate>
+                    <div class="input-group">
+                        <input type="email" id="news-email" placeholder="Seu melhor e-mail institucional" required>
+                        <span class="focus-border"></span>
+                    </div>
+                    <button type="submit" class="btn-submit">Inscrever-se</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-drawer-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" role="dialog" aria-label="Carrinho de compras">
+        <div class="cart-drawer-header">
+            <h3>Seu Carrinho</h3>
+            <button id="close-cart-btn" aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="shipping-progress-container">
+            <span id="shipping-alert">Faltam <strong id="shipping-remains">R$ 200,00</strong> para <strong>Frete Grátis</strong></span>
+            <div class="progress-bar"><div class="progress-fill" id="shipping-bar"></div></div>
+        </div>
+        <div class="cart-drawer-body" id="cart-items-container">
+            </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-summary-line">
+                <span>Subtotal</span>
+                <span id="cart-subtotal-val">R$ 0,00</span>
+            </div>
+            <button class="btn-checkout" id="checkout-btn" disabled>Finalizar Compra</button>
+        </div>
+    </aside>
+
+
+    <section class="faq-section" id="faq">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Perguntas Frequentes</h2>
+                    <p>Tudo o que você precisa saber sobre o ecossistema Atlas.</p>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Quais são as políticas de garantia dos hardwares?
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Todos os nossos equipamentos possuem garantia estendida de 2 anos direto com a Atlas Store, cobrindo qualquer defeito de fabricação. O processo de RMA é automatizado e o frete de devolução é por nossa conta.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Como funciona o envio para o meu estado?
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Trabalhamos com uma malha logística própria. Pedidos aprovados até as 14h são despachados no mesmo dia. O prazo médio de entrega varia de 2 a 5 dias úteis, dependendo da sua região.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Posso parcelar minhas compras no PIX?
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Através da nossa parceria com as principais fintechs, oferecemos a opção de PIX Parcelado em até 4x sem juros, mediante análise de crédito no momento do checkout.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="modal-overlay" id="quick-view-modal" aria-hidden="true" role="dialog">
+        <div class="modal-content">
+            <button class="close-modal-btn" id="close-modal" aria-label="Fechar detalhes"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-inject-area">
+                </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-col">
+                <span class="logo">Atlas<span>Store</span></span>
+                <p>Desenvolvido sob rígidos padrões de arquitetura de software, focado em conversão e Web Vitals de ponta.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Navegação Estendida</h4>
+                <ul>
+                    <li><a href="#">Políticas de Privacidade</a></li>
+                    <li><a href="#">Termos de Licenciamento</a></li>
+                    <li><a href="#">Developer API Docs</a></li>
+                </ul>
+            </div>
+            <div class="footer-social-col">
+                <h4>Social Network Core</h4>
+                <div class="socials">
+                    <a href="#" aria-label="Acessar Instagram Corporativo"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Acessar LinkedIn Professional"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Acessar Portfólio GitHub Source"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Atlas Store Enterprise. Engineered with raw JavaScript, CSS Custom Properties & Semantic HTML5.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
